@@ -1,0 +1,13 @@
+# Secrets & local env
+.env
+*.local
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated dataset artifacts (can be regenerated via dataset/generate_dataset.py)
+dataset/expanded/
